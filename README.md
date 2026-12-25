@@ -20,15 +20,21 @@ Tugas Praktikum Cloud Computing, Tugas Kelompok Minggu 11: Deployment Aplikasi W
 <img width="1890" height="901" alt="image" src="https://github.com/user-attachments/assets/9d6c58c0-9d4c-40cf-8126-dfdc290322b1" />
 
 ### Data buku (Read)
-![Data buku](screenshots/data-buku.png)
+<img width="1892" height="898" alt="image" src="https://github.com/user-attachments/assets/fd7f7d15-ef90-4a03-9a18-b5ab2a1447b2" />
+
 ### Tambah buku (Create)
-![Tambah buku](screenshots/tambah.png)
+<img width="1878" height="892" alt="image" src="https://github.com/user-attachments/assets/27b6ea49-8940-47bc-8e79-1b1f3dc573db" />
+
 ### Ubah buku (Update)
-![Ubah buku](screenshots/edit.png)
+<img width="1877" height="883" alt="image" src="https://github.com/user-attachments/assets/c4022df4-8e51-4527-9565-a5ef57ee9872" />
+
 ### Hapus buku (Delete)
-![Hapus buku](screenshots/hapus.png)
+<img width="1887" height="883" alt="image" src="https://github.com/user-attachments/assets/1d73b2ce-3bf8-45ff-a84f-0b2f59e5398e" />
+
 ### Pinjam buku
-![Pinjaman](screenshots/pinjam.png)
+<img width="1882" height="905" alt="image" src="https://github.com/user-attachments/assets/2fa5517f-ac1c-470a-8d1a-b701a378e9de" />
+<img width="1892" height="893" alt="image" src="https://github.com/user-attachments/assets/28565e51-adfe-46f0-97b3-8ac6d9e41ce8" />
+
 
 ## Fitur
 - Register, login, logout (password di-hash)

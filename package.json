@@ -1,0 +1,12 @@
+{
+  "name": "smart-library-web",
+  "version": "1.0.0",
+  "description": "Smart Library Information System - Node.js + MySQL",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20.12" },
+  "dependencies": {
+    "express": "^5.0.0",
+    "mysql2": "^3.11.0"
+  }
+}

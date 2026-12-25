@@ -2,6 +2,33 @@
 
 Versi web dari Smart Library (sebelumnya Java CLI), dibuat dengan Node.js, Express, dan MySQL.
 
+**Alamat aplikasi:** http://IP_VPS
+
+Tugas Praktikum Cloud Computing, Tugas Kelompok Minggu 11: Deployment Aplikasi Web Sederhana di VPS.
+
+## Pengumpulan
+| Yang diminta | Letaknya |
+|---|---|
+| Source code | repo ini |
+| File database | [database.sql](database.sql) |
+| Screenshot aplikasi | [bagian Screenshot](#screenshot) |
+| Dokumentasi deployment | [bagian Deployment](#deployment-di-vps-ubuntu-22042404) |
+| Alamat IP VPS | di bagian atas halaman ini |
+
+## Screenshot
+### Login
+![Login](screenshots/login.png)
+### Data buku (Read)
+![Data buku](screenshots/data-buku.png)
+### Tambah buku (Create)
+![Tambah buku](screenshots/tambah.png)
+### Ubah buku (Update)
+![Ubah buku](screenshots/edit.png)
+### Hapus buku (Delete)
+![Hapus buku](screenshots/hapus.png)
+### Pinjam buku
+![Pinjaman](screenshots/pinjam.png)
+
 ## Fitur
 - Register, login, logout (password di-hash)
 - Admin: tambah, lihat, ubah, hapus buku; lihat semua peminjaman
@@ -24,14 +51,11 @@ apt install -y nodejs
 npm install -g pm2
 ```
 
-### 2. Upload source code
-Jalankan dari laptop, di folder tempat file zip berada:
+### 2. Ambil source code
+Di VPS:
 ```bash
-scp smart-library-web.zip root@IP_VPS:/root/
-```
-Lalu di VPS:
-```bash
-unzip smart-library-web.zip -d /var/www/
+apt install -y git
+git clone https://github.com/DikaMahendraa/web-peminjaman-buku-sederhana.git /var/www/smart-library-web
 cd /var/www/smart-library-web
 npm install --omit=dev
 ```
@@ -88,13 +112,6 @@ mysql smart_library -e "SELECT * FROM books; SELECT * FROM borrowings;"
 | 502 Bad Gateway | `pm2 status`, `pm2 logs smart-library` |
 | Gagal start / akses database ditolak | isi `.env` dan user MySQL di langkah 3 |
 | Browser tidak bisa membuka IP | `ufw status` dan firewall di panel VPS |
-
-## Checklist pengumpulan
-- [ ] Source code
-- [ ] `database.sql`
-- [ ] Screenshot: login, data buku, tambah, edit, hapus, pinjam
-- [ ] Dokumentasi deployment (README ini)
-- [ ] Alamat IP VPS
 
 ## Anggota
 - I Gede Mahea Adinata (42530041)

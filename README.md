@@ -17,7 +17,8 @@ Tugas Praktikum Cloud Computing, Tugas Kelompok Minggu 11: Deployment Aplikasi W
 
 ## Screenshot
 ### Login
-![Login](screenshots/login.png)
+<img width="1890" height="901" alt="image" src="https://github.com/user-attachments/assets/9d6c58c0-9d4c-40cf-8126-dfdc290322b1" />
+
 ### Data buku (Read)
 ![Data buku](screenshots/data-buku.png)
 ### Tambah buku (Create)

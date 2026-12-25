@@ -3,6 +3,7 @@
 Versi web dari Smart Library (sebelumnya Java CLI), dibuat dengan Node.js, Express, dan MySQL.
 
 **Alamat aplikasi:** http://IP_VPS
+Mohon maaf sebelumnya karena untuk membutuhkan ip_vps itu berbayar jadi kami tidak bisa mengirimkan ip_vpsnya, terimakasih
 
 Tugas Praktikum Cloud Computing, Tugas Kelompok Minggu 11: Deployment Aplikasi Web Sederhana di VPS.
 
